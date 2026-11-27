@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Two Design//Ronald y Verónica//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ronaldveronica2027@twodesign
+DTSTAMP:20261126T000000Z
+DTSTART;TZID=America/Guatemala:20270424T140000
+DTEND;TZID=America/Guatemala:20270424T230000
+SUMMARY:Ronald & Verónica
+DESCRIPTION:Nos encantará compartir este día contigo. Ceremonia a las 2:00 pm y recepción a las 4:00 pm.
+LOCATION:San Bartolomé Milpas Altas, Sacatepéquez
+END:VEVENT
+END:VCALENDAR
