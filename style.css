@@ -8,10 +8,10 @@
     --sand: #D7C9AF;
     --line: rgba(24,26,39,.16);
     --card: rgba(240,239,237,.82);
-    --rose-gold-text: linear-gradient(120deg, #62666d 0%, #aeb3ba 24%, #f4f6f8 50%, #aeb3ba 76%, #62666d 100%);
-    --gold-text: linear-gradient(135deg, #555a62 0%, #9da3ab 18%, #f1f3f5 38%, #c8cdd3 50%, #858b94 68%, #ffffff 84%, #555a62 100%);
+    --rose-gold-text: linear-gradient(120deg, #3f454e 0%, #737a84 24%, #c6cbd1 50%, #737a84 76%, #3f454e 100%);
+    --gold-text: linear-gradient(135deg, #343a43 0%, #69717b 18%, #c2c7cd 38%, #e0e3e7 50%, #858d97 68%, #d5d9de 84%, #343a43 100%);
     --black-gloss-text: linear-gradient(135deg, #101524 0%, #16203a 12%, #23406f 24%, #8ba4d1 34%, #dfe7f5 42%, #2c4f88 52%, #18233d 62%, #4d72ad 74%, #f1f5fc 84%, #22365f 92%, #101524 100%);
-    --gradient-accent: linear-gradient(120deg, #181A27 0%, #22273B 30%, #737982 62%, #dfe3e8 100%);
+    --gradient-accent: linear-gradient(120deg, #181A27 0%, #22273B 30%, #68717c 62%, #cbd0d6 100%);
 
     --title: "Cinzel", serif;
     --body-serif: "Cormorant Garamond", serif;
@@ -411,7 +411,7 @@ a{
     font-size:15px;
     letter-spacing:.18em;
     text-transform:uppercase;
-    background:linear-gradient(135deg, #555a62 0%, #aeb3ba 38%, #e5e8ec 62%, #555a62 100%);
+    background:linear-gradient(135deg, #343a43 0%, #69717b 38%, #cbd0d6 62%, #343a43 100%);
     -webkit-background-clip:text;
     -webkit-text-fill-color:transparent;
     background-clip:text;
@@ -1675,11 +1675,11 @@ a{
       margin-top:-55px;
       padding:18px 0 0;
     }
-    .reception-cala{
-      left:30px;
-      bottom:210px;
-      top:-150px;
-      width:150px;
+    .reception-cala {
+        left: 130px;
+        bottom: 210px;
+        top: -123px;
+        width: 150px;
     }
     .reception-oval{
       width:min(100%, 190px);
