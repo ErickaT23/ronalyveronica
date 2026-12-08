@@ -41,14 +41,14 @@ const config = {
   evento: {
     ceremonia: {
       titulo: "Ceremonia",
-      lugar: "Iglesia San Bartolomé M.A",
+       lugar: "Iglesia San Bartolomé Apóstol",
       hora: "2:00 PM",
       direccion: "San Bartolomé Milpas Altas, Sacatepéquez",
       ubicacionUrl: "https://waze.com/ul/h9fxe0e1d3"
     },
     recepcion: {
       titulo: "Recepción",
-      lugar: "Jardín Panimaquim",
+       lugar: "Jardín Panimaquin",
       hora: "4:00 PM",
       direccion: "San Bartolomé Milpas Altas, Sacatepéquez",
       ubicacionUrl: "https://waze.com/ul/h9fxe03pn4"

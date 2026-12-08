@@ -61,8 +61,8 @@ function buildEventConfigSeedPayload(source = window.config) {
     date: "2027-04-24",
     time: "14:00",
     timezone: "America/Guatemala",
-      venue: source?.evento?.ceremonia?.lugar || "Iglesia San Bartolomé M.A",
-      reception: source?.evento?.recepcion?.lugar || "Jardín Panimaquim"
+      venue: source?.evento?.ceremonia?.lugar || "Iglesia San Bartolomé Apóstol",
+      reception: source?.evento?.recepcion?.lugar || "Jardín Panimaquin"
   };
 }
 
